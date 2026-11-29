@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Sid's Christmas List 2026</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#FBF7F0; --ink:#1F3B2D; --muted:#4F6658; --primary:#3E7C5A; --line:#A9CDB5;
+  --link:#2F6B4B; --link-hover:#1E4A33; --visited:#7A4E6E; --hl:#F6D9D9;
+  --band1:#DCEFE2; --band2:#F8E1E1; --cta:#F2C86B; --cta-ink:#1F3B2D;
+  --berry:#C25B67; --berry-soft:#F3C9CD; --done:#E9F3EC;
+  --foot:#1F3B2D; --foot-ink:#FBF7F0; --foot-link:#F3C9CD;
+  color-scheme:light;
+  box-sizing:border-box; padding-top:env(safe-area-inset-top,0px); padding-bottom:env(safe-area-inset-bottom,0px);
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --bg:#11231A; --ink:#EEF4EF; --muted:#AFC4B5; --primary:#8CC7A2; --line:#3E7C5A;
+    --link:#A9DDBB; --link-hover:#D3EEDB; --visited:#E3B8D4; --hl:#4A2A30;
+    --band1:#173326; --band2:#36202A; --berry:#F0A0A9; --berry-soft:#5A2E36; --done:#1C3A2B;
+    --foot:#0A1710; --foot-ink:#EEF4EF; --foot-link:#F3C9CD; color-scheme:dark;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#11231A; --ink:#EEF4EF; --muted:#AFC4B5; --primary:#8CC7A2; --line:#3E7C5A;
+  --link:#A9DDBB; --link-hover:#D3EEDB; --visited:#E3B8D4; --hl:#4A2A30;
+  --band1:#173326; --band2:#36202A; --berry:#F0A0A9; --berry-soft:#5A2E36; --done:#1C3A2B;
+  --foot:#0A1710; --foot-ink:#EEF4EF; --foot-link:#F3C9CD; color-scheme:dark;
+}
+*{box-sizing:border-box}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 18px/1.6 "Instrument Sans",system-ui,-apple-system,"Segoe UI",sans-serif}
+.wrap{max-width:720px;margin:0 auto;padding:0 22px}
+h1,h2,h3{font-family:Fraunces,Georgia,serif;line-height:1.15;margin:0}
+p{margin:0 0 .8em;max-width:62ch}
+
+a{color:var(--link);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px;transition:color .15s,background-color .15s,text-decoration-thickness .15s}
+a:visited{color:var(--visited)}
+a:hover{color:var(--link-hover);text-decoration-thickness:2px;background:var(--hl)}
+a:focus-visible{outline:2px solid var(--primary);outline-offset:2px;border-radius:2px}
+
+/* candy-cane stripe under the header */
+header{position:relative;padding-bottom:6px}
+header::after{content:"";position:absolute;left:0;right:0;bottom:0;height:6px;background:repeating-linear-gradient(-45deg,var(--berry) 0 10px,var(--bg) 10px 20px,var(--primary) 20px 30px,var(--bg) 30px 40px)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-top:16px;padding-bottom:14px;flex-wrap:wrap}
+.brand{font:700 20px Fraunces,Georgia,serif}
+nav{display:flex;gap:6px 16px;align-items:center;flex-wrap:wrap}
+nav a,nav a:visited{color:var(--ink);text-decoration:none;font-weight:500;padding:4px 2px;border-bottom:2px solid transparent}
+nav a:hover{background:none;color:var(--link);border-bottom-color:var(--berry)}
+.toggle{font:600 14px "Instrument Sans",system-ui,sans-serif;color:var(--ink);background:transparent;border:1.5px solid var(--primary);border-radius:999px;padding:6px 14px;cursor:pointer}
+.toggle:hover{background:var(--hl)}
+.toggle:focus-visible{outline:2px solid var(--primary);outline-offset:2px}
+
+.hero{padding:52px 22px 36px}
+.hero h1{font-size:clamp(32px,6vw,48px);letter-spacing:-.01em;max-width:18ch;margin-bottom:16px}
+.hero p{font-size:20px;color:var(--muted)}
+.hero .flakes{display:block;margin:0 0 14px;color:var(--berry)}
+
+/* spoiler panel */
+.spoil{margin:8px 0 0;padding:16px 18px;border:1.5px dashed var(--berry);border-radius:12px;background:var(--bg)}
+.spoil p{font-size:16px;font-weight:600;color:var(--ink);margin:0 0 10px}
+.reveal{font:600 15px "Instrument Sans",system-ui,sans-serif;color:var(--cta-ink);background:var(--cta);border:0;border-radius:999px;padding:9px 18px;cursor:pointer}
+.reveal:hover{filter:brightness(.95)}
+.reveal:focus-visible{outline:2px solid var(--primary);outline-offset:2px}
+.reveal.off{background:transparent;color:var(--ink);border:1.5px solid var(--primary)}
+.status{font-size:14px;color:var(--muted);margin:10px 0 0}
+.status:empty{display:none}
+
+section{padding:42px 0}
+section.b1{background:var(--band1)} section.b2{background:var(--band2)}
+section>.wrap>h2{font-size:32px;margin-bottom:8px}
+.intro{color:var(--muted);font-size:17px}
+
+article{padding:22px 0;border-top:1px solid var(--line)}
+article:first-of-type{border-top:0}
+article .body{min-width:0}
+h3{font-size:23px;margin-bottom:8px}
+h3 a,h3 a:visited{color:var(--link);text-decoration:none;background:linear-gradient(var(--cta),var(--cta)) 0 100%/100% 3px no-repeat;padding-bottom:2px;transition:background-size .2s,color .15s}
+h3 a:hover{color:var(--cta-ink);background:linear-gradient(var(--cta),var(--cta)) 0 100%/100% 100% no-repeat}
+.b1 a:not(.keep),.b2 a:not(.keep){color:var(--link-hover)}
+.b1 a:visited,.b2 a:visited{color:var(--visited)}
+.b1 h3 a,.b2 h3 a{color:var(--link-hover)}
+.b1 h3 a:hover,.b2 h3 a:hover{color:var(--cta-ink)}
+.b1 a:hover,.b2 a:hover{background-color:var(--bg)}
+
+.specs{list-style:none;margin:0 0 .6em;padding:0;display:flex;flex-wrap:wrap;gap:2px 0;font-size:16px;color:var(--muted)}
+.specs li{padding:0 12px;border-left:2px solid var(--line)}
+.specs li:first-child{padding-left:0;border-left:0}
+.fine{font-size:16px;color:var(--muted)}
+.code{font:600 14px ui-monospace,SFMono-Regular,Menlo,monospace;background:var(--bg);border:1.5px dashed var(--primary);border-radius:4px;padding:1px 8px}
+.tag{font-size:14px;font-weight:600;background:var(--cta);color:var(--cta-ink);border-radius:4px;padding:1px 8px;white-space:nowrap}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+button.code{color:var(--ink);cursor:pointer;display:inline-flex;align-items:center;gap:10px;padding:8px 8px 8px 12px;line-height:1.3}
+button.code:hover{border-style:solid;border-color:var(--link-hover)}
+button.code:focus-visible{outline:2px solid var(--primary);outline-offset:2px}
+button.code .copy-label{display:inline-flex;align-items:center;font:600 12px "Instrument Sans",system-ui,sans-serif;color:var(--link-hover);border-left:1.5px solid var(--line);padding-left:8px}
+button.code.done{background:var(--cta);color:var(--cta-ink);border-style:solid;border-color:var(--cta)}
+button.code.done .copy-label{color:var(--cta-ink);border-left-color:var(--cta-ink)}
+
+/* check-off button: only shown once someone reveals purchases */
+.claim{display:none;align-items:center;gap:8px;margin-top:6px;font:600 14px "Instrument Sans",system-ui,sans-serif;color:var(--ink);background:var(--bg);border:1.5px solid var(--primary);border-radius:999px;padding:7px 14px 7px 10px;cursor:pointer;white-space:nowrap}
+.claim:hover{background:var(--hl)}
+.claim:focus-visible{outline:2px solid var(--primary);outline-offset:2px}
+.claim .box{width:18px;height:18px;border:2px solid var(--primary);border-radius:5px;display:inline-grid;place-items:center;background:var(--bg)}
+.claim .box svg{opacity:0}
+.claim[aria-pressed="true"]{background:var(--berry);border-color:var(--berry);color:#fff}
+.claim[aria-pressed="true"] .box{border-color:#fff;background:#fff;color:var(--berry)}
+.claim[aria-pressed="true"] .box svg{opacity:1}
+.claim:disabled{opacity:.6;cursor:progress}
+.revealed .claim{display:inline-flex}
+.status{font-weight:400!important;color:var(--muted)!important}
+
+.bought-note{display:none;font-size:14px;font-weight:600;color:var(--berry);margin:0 0 6px}
+.revealed article.bought{background:var(--done);margin:0 -14px;padding-left:14px;padding-right:14px;border-radius:10px}
+.revealed article.bought .bought-note{display:block}
+.revealed article.bought h3 a{text-decoration:line-through;text-decoration-thickness:2px;text-decoration-color:var(--berry)}
+.revealed article.bought .body>*:not(h3):not(.bought-note){opacity:.65}
+
+article.has-img{display:grid;grid-template-columns:200px 1fr;gap:18px 26px;align-items:start}
+article.has-img figure{margin:0}
+article.has-img img{display:block;width:100%;height:auto;aspect-ratio:1;object-fit:contain;border-radius:10px;border:1px solid var(--line);background:#fff}
+@media (max-width:560px){article.has-img{grid-template-columns:1fr}article.has-img figure{max-width:260px}}
+
+footer{background:var(--foot);color:var(--foot-ink);padding:30px 0;font-size:16px;text-align:center;--fm:#A9C2B1}
+.fnote{margin:0 auto 18px;max-width:62ch}
+.legal{margin:0;max-width:none;display:flex;justify-content:center;align-items:center;gap:14px;color:var(--fm)}
+footer a:focus-visible{outline-color:var(--foot-link)}
+footer a,footer a:visited{color:var(--foot-link)}
+footer a:hover{color:var(--foot-ink);background:none}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <span class="brand">Sid's Christmas List</span>
+    <nav aria-label="Sections">
+      <a href="#cooking">Cooking</a>
+      <a href="#clothing">Clothing</a>
+      <a href="#tinkering">Tinkering</a>
+      <a href="#blu-rays">Blu-rays</a>
+      <a href="#whiskey">Whiskey</a>
+      <a href="#coffee">Coffee</a>
+      <button class="toggle" id="theme" type="button">Switch to dark</button>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <div class="wrap hero">
+    <svg class="flakes" viewBox="0 0 120 20" width="120" height="20" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><g id="f"><path d="M10 2v16M3 6l14 8M3 14l14-8"/></g><use href="#f" x="50"/><use href="#f" x="100"/><circle cx="35" cy="10" r="2" fill="currentColor" stroke="none"/><circle cx="85" cy="10" r="2" fill="currentColor" stroke="none"/></svg>
+    <h1>Sid's Christmas List 2026</h1>
+    <p>Click the name of each item to open its link.</p>
+    <div class="spoil" id="spoil">
+      <p>Click the button below to show what's already been bought. Make sure to click the checkbox once you've bought an item.</p>
+      <button class="reveal" id="reveal" type="button">Show what's been bought</button>
+      <p class="status" id="status" role="status"></p>
+    </div>
+  </div>
+
+  <section class="b1" id="cooking">
+    <div class="wrap">
+      <h2>Cooking Gear</h2>
+      <article class="has-img" data-id="earlywood-flat-saute"><figure><img src="images/earlywood.jpg" alt="Earlywood flat sauté set" loading="lazy"></figure><div class="body">
+        <p class="bought-note">Already bought</p>
+        <h3><a href="https://www.earlywood.com/collections/best-sellers/products/wooden-spatula-set" target="_blank" rel="noopener noreferrer">Earlywood Flat Sauté Set</a></h3>
+        <ul class="specs"><li>Wood type: Ebony-Jatoba-Bloodwood</li></ul>
+      </div></article>
+      <article class="has-img" data-id="gestura-stando-gold"><figure><img src="images/gestura.jpg" alt="Gestura Stando gold kitchen tweezers" loading="lazy"></figure><div class="body">
+        <p class="bought-note">Already bought</p>
+        <h3><a href="https://carbonknifeco.com/products/gestura-10-stando-tweezer-gold" target="_blank" rel="noopener noreferrer">Gestura Stando Gold</a></h3>
+      </div></article>
+    </div>
+  </section>
+
+  <section id="clothing">
+    <div class="wrap">
+      <h2>Clothing</h2>
+      <article class="has-img" data-id="vuori-kore-short"><figure><img src="images/vuori.jpg" alt="Vuori Kore lined 5-inch shorts" loading="lazy"></figure><div class="body">
+        <p class="bought-note">Already bought</p>
+        <h3><a href="https://vuoriclothing.com/products/kore-short-lined-5-pomegranate" target="_blank" rel="noopener noreferrer">Vuori Kore Short Lined 5"</a></h3>
+        <ul class="specs"><li>Color: Pomegranate or Black</li><li>Size: M</li></ul>
+        <p class="fine">20% off with code <span class="code">NEWVUORI-V220</span></p>
+      </div></article>
+      <article class="has-img" data-id="ciele-gocap"><figure><img src="images/ciele.jpg" alt="Ciele GOCap Classic Athletics in Shadowcast" loading="lazy"></figure><div class="body">
+        <p class="bought-note">Already bought</p>
+        <h3><a href="https://cieleathletics.com/products/gocapclassic-athletics-shadowcast?variant=51998810341650" target="_blank" rel="noopener noreferrer">Ciele GOCap Classic Athletics</a></h3>
+        <ul class="specs"><li>Color: Shadowcast</li><li>Size: S/M</li></ul>
+      </div></article>
+    </div>
+  </section>
+
+  <section class="b2" id="tinkering">
+    <div class="wrap">
+      <h2>Tinkering</h2>
+      <article class="has-img" data-id="soleilwear-screwdriver"><figure><img src="images/screwdriver.jpg" alt="Soleilwear electric precision screwdriver set" loading="lazy"></figure><div class="body">
+        <p class="bought-note">Already bought</p>
+        <h3><a href="https://www.amazon.com/dp/B0FF9VMVQT" target="_blank" rel="noopener noreferrer">Soleilwear Electric Precision Screwdriver</a></h3>
+      </div></article>
+      <article class="has-img" data-id="m5stick-s3"><figure><img src="images/iot.jpg" alt="M5StickS3 ESP32-S3 mini IoT dev kit" loading="lazy"></figure><div class="body">
+        <p class="bought-note">Already bought</p>
+        <h3><a href="https://shop.m5stack.com/products/m5sticks3-esp32s3-mini-iot-dev-kit" target="_blank" rel="noopener noreferrer">M5StickS3 ESP32-S3 Mini IoT Dev Kit</a></h3>
+      </div></article>
+    </div>
+  </section>
+
+  <section id="blu-rays">
+    <div class="wrap">
+      <h2>Blu-rays</h2>
+      <article class="has-img" data-id="wonderful-life"><figure><img src="images/wonderfullife.jpg" alt="It's a Wonderful Life Blu-ray cover" loading="lazy"></figure><div class="body">
+        <p class="bought-note">Already bought</p>
+        <h3><a href="https://www.amazon.com/dp/B07W7GVTGS" target="_blank" rel="noopener noreferrer">It's a Wonderful Life</a></h3>
+      </div></article>
+      <article class="has-img" data-id="the-odyssey"><figure><img src="images/odyssey.jpg" alt="The Odyssey Blu-ray cover" loading="lazy"></figure><div class="body">
+        <p class="bought-note">Already bought</p>
+        <h3><a href="https://www.amazon.com/dp/B0HJBMRJS1" target="_blank" rel="noopener noreferrer">The Odyssey</a></h3>
+      </div></article>
+      <article class="has-img" data-id="spider-man-bnd"><figure><img src="images/spiderman.jpg" alt="Spider-Man: Brand New Day Blu-ray cover" loading="lazy"></figure><div class="body">
+        <p class="bought-note">Already bought</p>
+        <h3><a href="https://www.amazon.com/dp/B0H8T9989G" target="_blank" rel="noopener noreferrer">Spider-Man: Brand New Day</a></h3>
+        <p><span class="tag">Releases Dec 15</span></p>
+      </div></article>
+    </div>
+  </section>
+
+  <section class="b1" id="whiskey">
+    <div class="wrap">
+      <h2>Whiskey</h2>
+      <p class="intro">These links go to OHLQ, which shows which nearby shops have bottles in stock.</p>
+      <article class="has-img" data-id="redwood-emerald-giant"><figure><img src="images/rye.jpg" alt="Bottle of Redwood Empire Emerald Giant Cask Strength Rye" loading="lazy"></figure><div class="body">
+        <p class="bought-note">Already bought</p>
+        <h3><a href="https://www.ohlq.com/liquor/whiskey/american/rye/redwood-empire-emerald-giant-cask-strength-rye" target="_blank" rel="noopener noreferrer">Redwood Empire Emerald Giant Cask Strength Rye</a></h3>
+      </div></article>
+      <article class="has-img" data-id="redwood-pipe-dream"><figure><img src="images/bourbon.jpg" alt="Bottle of Redwood Empire Pipe Dream Cask Strength Bourbon" loading="lazy"></figure><div class="body">
+        <p class="bought-note">Already bought</p>
+        <h3><a href="https://www.ohlq.com/liquor/whiskey/american/bourbon/redwood-empire-pipe-dream-cask-strength-bourbon" target="_blank" rel="noopener noreferrer">Redwood Empire Pipe Dream Cask Strength Bourbon</a></h3>
+      </div></article>
+    </div>
+  </section>
+
+  <section class="b2" id="coffee">
+    <div class="wrap">
+      <h2>Coffee</h2>
+      <p class="intro">Feel free to pick out any coffee for me to try. These are some of my favorite roasters. If you buy from one of these roasters, check it off, so others will know to try a different one.</p>
+      <article class="has-img" data-id="coffee-sey"><figure><img src="images/sey.jpg" alt="Sey coffee bag" loading="lazy"></figure><div class="body">
+        <p class="bought-note">Someone's getting coffee from here</p>
+        <h3><a href="https://www.seycoffee.com/collections/coffee" target="_blank" rel="noopener noreferrer">Sey</a></h3>
+      </div></article>
+      <article class="has-img" data-id="coffee-passenger"><figure><img src="images/passenger.jpg" alt="Passenger coffee bag" loading="lazy"></figure><div class="body">
+        <p class="bought-note">Someone's getting coffee from here</p>
+        <h3><a href="https://drinkpassenger.com/collections/coffee" target="_blank" rel="noopener noreferrer">Passenger</a></h3>
+      </div></article>
+      <article class="has-img" data-id="coffee-florin"><figure><img src="images/florin.jpg" alt="Florin coffee bag" loading="lazy"></figure><div class="body">
+        <p class="bought-note">Someone's getting coffee from here</p>
+        <h3><a href="https://www.florincoffee.com/collections/all" target="_blank" rel="noopener noreferrer">Florin</a></h3>
+        <p><span class="tag">Local Roaster</span></p>
+      </div></article>
+      <article class="has-img" data-id="coffee-one-line"><figure><img src="images/oneline.jpg" alt="One Line coffee bag" loading="lazy"></figure><div class="body">
+        <p class="bought-note">Someone's getting coffee from here</p>
+        <h3><a href="https://www.onelinecoffee.com/collections/coffee" target="_blank" rel="noopener noreferrer">One Line</a></h3>
+        <p><span class="tag">Local Roaster</span></p>
+      </div></article>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p class="fnote">Thank you, and Merry Christmas! Back to the <a href="#cooking">top of the list</a>.</p>
+    <p class="legal"><span>&copy; 2026 Sid Yadav</span></p>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var root=document.documentElement, btn=document.getElementById('theme');
+  function isDark(){
+    var t=root.getAttribute('data-theme');
+    return t ? t==='dark' : window.matchMedia('(prefers-color-scheme: dark)').matches;
+  }
+  function label(){btn.textContent=isDark()?'Switch to light':'Switch to dark';}
+  btn.addEventListener('click',function(){
+    root.setAttribute('data-theme',isDark()?'light':'dark'); label();
+  });
+  label();
+})();
+(function(){
+  var live=document.createElement('div');live.className='sr';live.setAttribute('aria-live','polite');document.body.appendChild(live);
+  var S='<svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">',IC=S+'<rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V6a2 2 0 0 1 2-2h9"/></svg>',OK=S+'<path d="M5 12.5l4.5 4.5L19 7.5"/></svg>';
+  function legacy(t){return new Promise(function(ok,no){try{var a=document.createElement('textarea');a.value=t;a.setAttribute('readonly','');a.style.cssText='position:fixed;top:0;left:0;opacity:0';document.body.appendChild(a);a.select();a.setSelectionRange(0,t.length);var r=document.execCommand('copy');document.body.removeChild(a);r?ok():no();}catch(e){no(e);}});}
+  function copy(t){try{if(navigator.clipboard&&window.isSecureContext){return navigator.clipboard.writeText(t).catch(function(){return legacy(t);});}}catch(e){}return legacy(t);}
+  document.querySelectorAll('span.code').forEach(function(s){
+    var t=s.textContent.trim(),b=document.createElement('button'),timer;
+    b.type='button';b.className='code';b.setAttribute('aria-label','Copy code '+t);b.title='Copy code';
+    b.innerHTML='<span class="ct"></span><span class="copy-label">'+IC+'</span>';
+    b.firstChild.textContent=t;
+    var l=b.lastChild;
+    b.addEventListener('click',function(){
+      copy(t).then(function(){l.innerHTML=OK;b.classList.add('done');live.textContent=t+' copied';},function(){l.textContent='Failed';live.textContent='Copy failed';}).then(function(){clearTimeout(timer);timer=setTimeout(function(){l.innerHTML=IC;b.classList.remove('done');},2000);});
+    });
+    s.replaceWith(b);
+  });
+})();
+</script>
+<script type="module" src="checkoff.js"></script>
+</body>
+</html>

@@ -1,0 +1,31 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    // Anyone with the link can see and toggle check-offs, but only as
+    // { bought: true, at: <server time> } on one of the list's item ids.
+    match /claims/{itemId} {
+      allow read: if true;
+      allow delete: if itemId in ITEMS();
+      allow create, update: if itemId in ITEMS()
+        && request.resource.data.keys().hasOnly(['bought', 'at'])
+        && request.resource.data.bought == true
+        && request.resource.data.at == request.time;
+    }
+    // Everything else is locked.
+    match /{document=**} {
+      allow read, write: if false;
+    }
+
+    // Keep in sync with the data-id values in index.html.
+    function ITEMS() {
+      return [
+        'earlywood-flat-saute', 'gestura-stando-gold',
+        'vuori-kore-short', 'ciele-gocap',
+        'soleilwear-screwdriver', 'm5stick-s3',
+        'wonderful-life', 'the-odyssey', 'spider-man-bnd',
+        'redwood-emerald-giant', 'redwood-pipe-dream',
+        'coffee-sey', 'coffee-passenger', 'coffee-florin', 'coffee-one-line'
+      ];
+    }
+  }
+}
