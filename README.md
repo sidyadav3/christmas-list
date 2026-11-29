@@ -2,6 +2,8 @@
 
 A small static page for my Christmas list, built from the same template as the pickleball deals page. Gift-givers can mark items as bought so nobody doubles up.
 
+**Live site:** https://sidyadav3.github.io/christmas-list/
+
 ## Features
 
 - A pastel Christmas palette, with light and dark mode
