@@ -8,7 +8,6 @@ A small static page for my Christmas list, built from the same template as the p
 
 - A pastel Christmas palette, with light and dark mode
 - Shared check-offs: anyone with the link can mark an item as bought, and everyone sees it live
-- A spoiler cover: purchases stay hidden until a visitor presses **Show what's been bought**, so I can open the list without seeing what I'm getting (the choice is remembered per browser)
 - A one-tap copy button for the Vuori discount code
 - No build step or frameworks. Check-offs are stored in Firebase Firestore (free tier).
 
@@ -17,7 +16,7 @@ A small static page for my Christmas list, built from the same template as the p
 ```
 christmas-list/
 ├── index.html          # The page: HTML, CSS, theme toggle, and copy buttons
-├── checkoff.js         # Check-off and spoiler-cover logic
+├── checkoff.js         # Check-off logic
 ├── firebase-config.js  # Your Firebase config (null until set up)
 ├── firestore.rules     # Security rules to paste into Firebase
 ├── images/             # Product photos (resized JPEGs)

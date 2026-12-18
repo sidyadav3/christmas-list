@@ -60,14 +60,10 @@ nav a:hover{background:none;color:var(--link);border-bottom-color:var(--berry)}
 .hero p{font-size:20px;color:var(--muted)}
 .hero .flakes{display:block;margin:0 0 14px;color:var(--berry)}
 
-/* spoiler panel */
+/* check-off instructions panel */
 .spoil{margin:8px 0 0;padding:16px 18px;border:1.5px dashed var(--berry);border-radius:12px;background:var(--bg)}
 .spoil p{font-size:16px;font-weight:600;color:var(--ink);margin:0 0 10px}
-.reveal{font:600 15px "Instrument Sans",system-ui,sans-serif;color:var(--cta-ink);background:var(--cta);border:0;border-radius:999px;padding:9px 18px;cursor:pointer}
-.reveal:hover{filter:brightness(.95)}
-.reveal:focus-visible{outline:2px solid var(--primary);outline-offset:2px}
-.reveal.off{background:transparent;color:var(--ink);border:1.5px solid var(--primary)}
-.status{font-size:14px;color:var(--muted);margin:10px 0 0}
+.status{font-size:14px;color:var(--muted);margin:0}
 .status:empty{display:none}
 
 section{padding:42px 0}
@@ -102,7 +98,7 @@ button.code .copy-label{display:inline-flex;align-items:center;font:600 12px "In
 button.code.done{background:var(--cta);color:var(--cta-ink);border-style:solid;border-color:var(--cta)}
 button.code.done .copy-label{color:var(--cta-ink);border-left-color:var(--cta-ink)}
 
-/* check-off button: only shown once someone reveals purchases */
+/* check-off button */
 .claim{display:none;align-items:center;gap:8px;margin-top:6px;font:600 14px "Instrument Sans",system-ui,sans-serif;color:var(--ink);background:var(--bg);border:1.5px solid var(--primary);border-radius:999px;padding:7px 14px 7px 10px;cursor:pointer;white-space:nowrap}
 .claim:hover{background:var(--hl)}
 .claim:focus-visible{outline:2px solid var(--primary);outline-offset:2px}
@@ -135,7 +131,7 @@ footer a:hover{color:var(--foot-ink);background:none}
 @media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
 </style>
 </head>
-<body>
+<body class="revealed">
 <header>
   <div class="wrap">
     <span class="brand">Sid's Christmas List</span>
@@ -157,8 +153,7 @@ footer a:hover{color:var(--foot-ink);background:none}
     <h1>Sid's Christmas List 2026</h1>
     <p>Dearest familia, I know what you're thinking. Yes, this <em>ho ho ho</em> did in fact make his Christmas list into an interactive website. You're so welcome for making this so easy. As always, anything off list is welcome! Thank you!</p>
     <div class="spoil" id="spoil">
-      <p>Use the button below to see what's already been bought. Once you've bought an item, check it off.</p>
-      <button class="reveal" id="reveal" type="button">Show what's been bought</button>
+      <p>Items that have already been bought are crossed out. Once you've bought an item, check it off.</p>
       <p class="status" id="status" role="status"></p>
     </div>
   </div>

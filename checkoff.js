@@ -1,14 +1,10 @@
 // Shared "already bought" check-offs.
-// Purchases stay hidden until a visitor presses "Show what's been bought",
-// so Sid can open the list without spoiling anything.
 import { firebaseConfig } from './firebase-config.js';
 
 const SDK = 'https://www.gstatic.com/firebasejs/10.14.1/';
-const REVEAL_KEY = 'xmas-list-reveal';
 const LOCAL_KEY = 'xmas-list-claims';
 
 const body = document.body;
-const revealBtn = document.getElementById('reveal');
 const statusEl = document.getElementById('status');
 const items = [...document.querySelectorAll('article[data-id]')];
 
@@ -122,15 +118,5 @@ async function start() {
   store = localStore();
 }
 
-function setRevealed(on) {
-  body.classList.toggle('revealed', on);
-  revealBtn.textContent = on ? 'Hide what’s been bought' : 'Show what’s been bought';
-  revealBtn.classList.toggle('off', on);
-  try { localStorage.setItem(REVEAL_KEY, on ? '1' : '0'); } catch {}
-  if (on) { start(); render(); } else { statusEl.textContent = ''; }
-}
-
-revealBtn.addEventListener('click', () => setRevealed(!body.classList.contains('revealed')));
-let saved = null;
-try { saved = localStorage.getItem(REVEAL_KEY); } catch {}
-setRevealed(saved === '1');
+start();
+render();
